@@ -2,14 +2,14 @@ import csv
 import random
 
 # Name of the output CSV file
-filename = "products"
+filename = "nummer"
 
 # Define column names
 fields = ["product_ID", "price", "amount"]
 
 # Generate 5 rows of random data
 rows = []
-maxN=5
+maxN=100
 for i in range(maxN):
     product_id = i + 1                      # product_ID = 1,2,3,4,5
     price = random.randint(1, 100)          # random 1–100

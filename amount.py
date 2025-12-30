@@ -1,16 +1,25 @@
 import csv
 import os
 
+import pandas as pd
+
 # Ordner mit deinen CSV-Dateien
 folder_path = r"./"
 
 
 # Liste der Dateien
+#files = [
+   # "product5.csv",
+   # "products10.csv",
+    #"products50.csv",
+    #"products100.csv"
+#]
+
 files = [
-    "products5.csv",
-    "products10.csv",
-    "products50.csv",
-    "products100.csv"
+    "nummer5.csv",
+    "nummer10.csv",
+    "nummer50.csv",
+    "nummer100.csv"
 ]
 
 def sum_amount_column(filepath):
@@ -44,7 +53,10 @@ for filename in files:
     full_path = os.path.join(folder_path, filename)
     result = sum_amount_column( full_path)
     total, filtered = total_revenue_column(full_path)
-   # result3 = revenue_filtered(full_path)
+
+
+
+    # result3 = revenue_filtered(full_path)
     print(f"{filename}: Summe amount = {result}")
     print(f"{filename}: Gesamtumsatz = {total}")
     print(f"{filename}: Gesamtumsatz_filtered = {filtered}")
